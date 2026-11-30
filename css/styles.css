@@ -700,7 +700,7 @@ a.redLink:focus {
 /* ========================================
 10. FEATURED PRODUCT CARDS
 ======================================== */
-.featuredProductContainer {
+.featuredCategoryContainer {
   cursor: pointer;
   position: relative;
   border: 0 !important;
@@ -715,8 +715,8 @@ a.redLink:focus {
 }
 
 /* 10A. FEATURED PRODUCT IMAGE CONTAINER */
-.wme-new-items-products .featuredProductImgContainer,
-.wme-promotions-products .featuredProductImgContainer {
+.wme-new-items-products .featuredCategoryImgContainer,
+.wme-promotions-products .featuredCategoryImgContainer {
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -730,18 +730,18 @@ a.redLink:focus {
 
 /* LikeSew renders the product image as a
 background-image on a child div */
-.wme-new-items-products .featuredProductImgContainer > div,
-.wme-promotions-products .featuredProductImgContainer > div {
-  width: 100% !important;
-  height: 100% !important;
-  background-size: cover !important;
-  background-repeat: no-repeat !important;
-  background-position: center center !important;
-  transition: transform 0.3s ease;
+.wme-new-items-products .featuredCategoryImgContainer > img,
+.wme-promotions-products .featuredCategoryImgContainer > img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
 }
 
 /* 10B. FEATURED PRODUCT TITLE */
-.featuredProductTitle {
+.featuredCategoryTitle {
   text-align: left;
   background: transparent !important;
   border: 0 !important;
@@ -757,14 +757,14 @@ background-image on a child div */
     color 0.3s ease;
 }
 
-.featuredProductTitle a {
+.featuredCategoryTitle a {
   color: inherit;
   text-decoration: none;
 }
 
 /* 10C. FEATURED PRODUCT HOVER */
 @media (hover: hover) {
-  .featuredProductContainer:hover {
+  .featuredCategoryContainer:hover {
     transform: translateY(-3px);
     border: 0 !important;
     outline: 0 !important;
@@ -772,12 +772,12 @@ background-image on a child div */
   }
 
   .wme-new-items-products
-  .featuredProductContainer:hover
-  .featuredProductImgContainer > div,
+  .featuredCategoryContainer:hover
+  .featuredCategoryImgContainer > img,
   .wme-promotions-products
-  .featuredProductContainer:hover
-  .featuredProductImgContainer > div {
-    transform: scale(1.035);
+  .featuredCategoryContainer:hover
+  .featuredCategoryImgContainer > img {
+      transform: scale(1.035);
   }
 }
 
@@ -794,17 +794,17 @@ background-image on a child div */
 
 /* 10F. FEATURED PRODUCT HOVER TEXT */
 html body .wme-new-items-products
-.featuredProductContainer:hover
-.featuredProductTitle,
+.featuredCategoryContainer:hover
+.featuredCategoryTitle,
 html body .wme-new-items-products
-.featuredProductContainer:hover
-.featuredProductTitle a,
+.featuredCategoryContainer:hover
+.featuredCategoryTitle a,
 html body .wme-promotions-products
-.featuredProductContainer:hover
-.featuredProductTitle,
+.featuredCategoryContainer:hover
+.featuredCategoryTitle,
 html body .wme-promotions-products
-.featuredProductContainer:hover
-.featuredProductTitle a {
+.featuredCategoryContainer:hover
+.featuredCategoryTitle a {
   color: #2C4251 !important;
   background: transparent !important;
 }

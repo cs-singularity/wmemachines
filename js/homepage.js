@@ -128,7 +128,7 @@
 
         function moveFeaturedProducts() {
             const target = document.querySelector(".wme-new-items-products");
-            const firstProduct = document.querySelector(".featuredProductContainer");
+            const firstProduct = document.querySelector(".featuredCategoryContainer");
 
             if (!target || !firstProduct) {
                 return false;
@@ -205,7 +205,7 @@
         function addViewProductButtons() {
 
             const products =
-                document.querySelectorAll(".featuredProductContainer");
+                document.querySelectorAll(".featuredCategoryContainer");
 
             if (!products.length) {
                 return false;
@@ -220,7 +220,7 @@
                 const button = document.createElement("span");
 
                 button.className = "wme-product-button";
-                button.textContent = "View Product";
+                button.textContent = "View Collection";
 
                 product.appendChild(button);
 
